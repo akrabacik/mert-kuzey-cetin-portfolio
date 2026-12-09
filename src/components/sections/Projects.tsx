@@ -46,7 +46,15 @@ function ProjectCard({ project: p, ratio }: { project: Project; ratio: string })
         <ProjectCover project={p} className={cn(ratio, "rounded-[var(--radius-md)] border border-line transition-colors duration-500 group-hover:border-line-2")} />
         <div className="pointer-events-none absolute inset-x-0 top-0 flex items-center justify-between p-4">
           <span className="eyebrow text-fg/80">{p.index}</span>
-          <span className="eyebrow rounded-full border border-line-2 bg-ink/60 px-2.5 py-1 backdrop-blur">{t(statusLabel[p.status])}</span>
+          <span className="flex items-center gap-2">
+            {p.liveUrl && (
+              <span className="eyebrow flex items-center gap-1.5 rounded-full border border-accent/40 bg-ink/60 px-2.5 py-1 text-fg backdrop-blur">
+                <span className="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden />
+                {t(ui.projects.live)}
+              </span>
+            )}
+            <span className="eyebrow rounded-full border border-line-2 bg-ink/60 px-2.5 py-1 backdrop-blur">{t(statusLabel[p.status])}</span>
+          </span>
         </div>
         <div className="absolute bottom-4 right-4 grid h-11 w-11 translate-y-2 place-items-center rounded-full bg-fg text-ink opacity-0 transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100">
           <ArrowUpRight size={18} aria-hidden />

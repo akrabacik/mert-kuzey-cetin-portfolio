@@ -22,7 +22,7 @@ export function HeroScene({ className }: { className?: string }) {
     let cleanup = () => {};
     (async () => {
       try {
-        await whenIdle();
+        await whenIdle(300);
         if (disposed) return;
         const { AetherFlux, AETHER_SITE_TINT } = await import("./aether-flux");
         if (disposed || !canvas.current || !wrap.current) return;
@@ -34,7 +34,7 @@ export function HeroScene({ className }: { className?: string }) {
           {
             ...AETHER_SITE_TINT,
             gridN: mobile ? 14 : w < 1280 ? 20 : 24,
-            camDist: mobile ? 8.2 : 10,
+            camDist: mobile ? 8.2 : 10.5,
             mainAlpha: mobile ? 0.75 : 0.9,
             parallax: mobile ? 0.2 : 0.55,
           },
@@ -64,7 +64,7 @@ export function HeroScene({ className }: { className?: string }) {
     <div ref={wrap} className={className} aria-hidden>
       <canvas
         ref={canvas}
-        className="absolute inset-0 h-full w-full transition-opacity duration-[1.6s]"
+        className="absolute inset-0 h-full w-full transition-opacity duration-700"
         style={{ opacity: mode === "webgl" ? 1 : 0 }}
       />
       {mode !== "webgl" && <StaticField />}

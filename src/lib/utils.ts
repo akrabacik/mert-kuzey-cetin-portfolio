@@ -31,6 +31,6 @@ export function whenIdle(timeout = 1500): Promise<void> {
   return new Promise((res) => {
     const w = window as Window & { requestIdleCallback?: (cb: () => void, o?: { timeout: number }) => number };
     if (w.requestIdleCallback) w.requestIdleCallback(() => res(), { timeout });
-    else setTimeout(res, 600);
+    else setTimeout(res, 200);
   });
 }

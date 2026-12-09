@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowLeft, ArrowRight, ImageIcon } from "lucide-react";
+import { ArrowLeft, ArrowRight, ArrowUpRight, ImageIcon } from "lucide-react";
 import { useLang } from "@/lib/i18n";
 import { ui } from "@/content/ui";
 import { getProject, projects, statusLabel } from "@/content/projects";
@@ -46,6 +46,18 @@ export function CaseStudy({ slug }: { slug: string }) {
         />
         <Reveal delay={0.3}>
           <p className="mt-8 max-w-2xl text-lg leading-relaxed text-mute md:text-xl">{t(p.summary)}</p>
+          {p.liveUrl && (
+            <a
+              href={p.liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group mt-8 inline-flex h-12 items-center gap-3 rounded-full bg-fg px-6 text-[0.9375rem] font-medium text-ink transition-colors hover:bg-white"
+            >
+              <span className="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden />
+              {t(ui.projects.live)}
+              <ArrowUpRight size={16} className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden />
+            </a>
+          )}
         </Reveal>
 
         <Reveal delay={0.4} className="mt-12 grid grid-cols-2 gap-px overflow-hidden rounded-[var(--radius-md)] border border-line bg-line md:grid-cols-4">

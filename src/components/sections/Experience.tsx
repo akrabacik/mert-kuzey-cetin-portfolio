@@ -26,7 +26,7 @@ export function Experience() {
             <motion.div style={{ height: fill }} className="w-px bg-accent" />
           </div>
 
-          <ol className="space-y-20">
+          <ol className="space-y-16 md:space-y-20">
             {experience.map((e) => (
               <li key={e.company} className="relative grid gap-8 pl-10 md:grid-cols-12 md:pl-0">
                 <span className="absolute left-0 top-2 grid h-[15px] w-[15px] place-items-center rounded-full border border-accent bg-ink md:left-[25%]" aria-hidden>
@@ -36,7 +36,7 @@ export function Experience() {
                 <Reveal className="md:col-span-3 md:pr-10">
                   <div className="md:sticky md:top-28">
                     {e.period && <p className="eyebrow mb-2 text-accent">{e.period}</p>}
-                    <h3 className="text-3xl font-semibold tracking-[-0.03em]">{e.company}</h3>
+                    <h3 className={e.areas.length ? "text-3xl font-semibold tracking-[-0.03em]" : "text-2xl font-semibold tracking-[-0.03em]"}>{e.company}</h3>
                     {e.title && <p className="mt-2 text-mute">{t(e.title)}</p>}
                     <p className="mt-4 flex items-center gap-1.5 text-sm text-mute">
                       <MapPin size={13} aria-hidden /> {t(e.location)}
@@ -46,11 +46,13 @@ export function Experience() {
 
                 <div className="md:col-span-9 md:pl-14">
                   <Reveal>
-                    <p className="max-w-2xl text-lg leading-relaxed text-fg/90 md:text-xl">{t(e.summary)}</p>
+                    <p className={e.areas.length ? "max-w-2xl text-lg leading-relaxed text-fg/90 md:text-xl" : "max-w-2xl leading-relaxed text-mute"}>{t(e.summary)}</p>
                   </Reveal>
-                  <Reveal delay={0.1}>
-                    <p className="eyebrow mb-4 mt-12">{t(ui.experience.areas)}</p>
-                  </Reveal>
+                  {e.areas.length > 0 && (
+                    <Reveal delay={0.1}>
+                      <p className="eyebrow mb-4 mt-12">{t(ui.experience.areas)}</p>
+                    </Reveal>
+                  )}
                   <ul className="grid sm:grid-cols-2">
                     {e.areas.map((a, i) => (
                       <Reveal as="li" key={a.en} delay={0.04 * i} className="group flex items-center gap-4 border-b border-line py-4 transition-colors hover:border-line-2">
@@ -60,9 +62,12 @@ export function Experience() {
                     ))}
                   </ul>
                   {e.responsibilities && e.responsibilities.length > 0 && (
-                    <ul className="mt-8 list-disc space-y-2 pl-5 text-mute">
+                    <ul className="mt-10 space-y-3">
                       {e.responsibilities.map((r) => (
-                        <li key={r.en}>{t(r)}</li>
+                        <Reveal as="li" key={r.en} className="flex gap-3 text-[0.95rem] leading-relaxed text-mute">
+                          <span className="mt-[0.55em] h-px w-3 shrink-0 bg-accent" aria-hidden />
+                          {t(r)}
+                        </Reveal>
                       ))}
                     </ul>
                   )}

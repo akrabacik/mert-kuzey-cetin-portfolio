@@ -187,9 +187,10 @@ export const projects: Project[] = [
       en: "An AI-powered pharmacy management concept designed to support operational reporting, financial analysis and intelligent business insights.",
       tr: "Operasyonel raporlama, finansal analiz ve akıllı iş içgörülerini desteklemek için tasarlanmış, yapay zekâ destekli eczane yönetimi konsepti.",
     },
-    status: "concept",
+    status: "prototype",
     tech: [],
     cover: "pharmacy",
+    liveUrl: "https://pharma-ai-eight.vercel.app/dashboard",
     caseStudy: {
       overview: {
         en: "A concept for an assistant that helps a pharmacy owner understand operations and finances in plain language.",
@@ -203,15 +204,17 @@ export const projects: Project[] = [
         en: "An AI layer over operational and financial data that produces reports and answers questions conversationally.",
         tr: "Operasyonel ve finansal veriler üzerinde rapor üreten ve soruları sohbet ederek yanıtlayan bir yapay zekâ katmanı.",
       },
-      role: { en: "Concept and product design.", tr: "Konsept ve ürün tasarımı." },
+      role: { en: "Concept, product design and prototype development.", tr: "Konsept, ürün tasarımı ve prototip geliştirme." },
       process: [
         { en: "Listed the reports and questions an owner needs most.", tr: "Bir işletme sahibinin en çok ihtiyaç duyduğu rapor ve soruları listeledim." },
         { en: "Designed the data inputs and assistant interactions.", tr: "Veri girdilerini ve asistan etkileşimlerini tasarladım." },
+        { en: "Built a working dashboard prototype, deployed on Vercel.", tr: "Vercel üzerinde yayında olan çalışan bir dashboard prototipi geliştirdim." },
       ],
       screenshots: [],
       results: [],
       future: [
-        { en: "Working prototype with sample data.", tr: "Örnek verilerle çalışan prototip." },
+        { en: "Connect real pharmacy data sources.", tr: "Gerçek eczane veri kaynaklarının bağlanması." },
+        { en: "Deeper AI-generated financial insights.", tr: "Yapay zekâ ile daha derin finansal içgörüler." },
       ],
     },
   },

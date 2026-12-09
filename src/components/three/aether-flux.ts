@@ -524,7 +524,7 @@ export class AetherFlux {
     this.dust.position.copy(cam.position);
 
     const elapsed = performance.now() - this.appearStart;
-    this.uniforms.iAlpha.value = Math.max(0, Math.min(1, (elapsed - 300) / 1400)) * c.mainAlpha;
+    this.uniforms.iAlpha.value = Math.max(0, Math.min(1, elapsed / 700)) * c.mainAlpha;
 
     cam.layers.set(LAYERS.TORUS_SCENE);
     this.torusComposer.render();

@@ -47,7 +47,9 @@ const personLd = {
   sameAs: [site.linkedin],
   address: { "@type": "PostalAddress", addressCountry: "DO" },
   knowsAbout: focusAreas.map((f) => f.en),
+  jobTitle: "Production Operations Responsible & Process Handler",
   worksFor: { "@type": "Organization", name: "Acun Medya" },
+  email: `mailto:${site.email}`,
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

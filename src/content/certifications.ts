@@ -1,8 +1,11 @@
 import type { Certification } from "@/lib/types";
 
-/**
- * Add ONLY certifications you have earned. The section stays hidden while this is empty.
- * Example:
- * { name: "PL-900: Power Platform Fundamentals", issuer: "Microsoft", date: "2026", credentialUrl: "https://..." }
- */
-export const certifications: Certification[] = [];
+/** Only certifications that have been earned (from Mert's CV). The section hides when empty. */
+export const certifications: Certification[] = [
+  {
+    name: "Microsoft Certified: Azure Fundamentals (AZ-900)",
+    issuer: "Microsoft",
+    date: "2020",
+    credentialUrl: "https://www.credly.com/badges/a5af1a46-08a3-47ab-8386-fe0045db11f5",
+  },
+];

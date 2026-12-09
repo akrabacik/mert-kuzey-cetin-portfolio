@@ -106,7 +106,7 @@ export function Nav() {
       <motion.header
         initial={{ y: -30, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
-        transition={{ duration: 1, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
+        transition={{ duration: 0.7, delay: 0.05, ease: [0.16, 1, 0.3, 1] }}
         className="fixed inset-x-0 top-3 z-50 px-3 md:top-5"
       >
         <nav

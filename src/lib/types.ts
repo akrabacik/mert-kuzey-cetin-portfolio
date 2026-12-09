@@ -15,6 +15,8 @@ export interface Project {
   tech: string[];
   /** Cover art variant used until real screenshots are provided. */
   cover: "catalog" | "field" | "automation" | "schedule" | "pharmacy" | "voice";
+  /** Public live demo URL, if any. */
+  liveUrl?: string;
   /** Optional real cover image under /public (e.g. "/images/projects/reward.webp"). */
   image?: string;
   caseStudy: {

@@ -32,10 +32,10 @@ export function Hero() {
   };
 
   return (
-    <section ref={ref} id="home" className="relative isolate flex min-h-[100svh] flex-col overflow-hidden">
+    <section ref={ref} id="home" className="relative isolate flex h-[100svh] min-h-[640px] flex-col overflow-hidden">
       {/* 3D scene (GetLayers slot) */}
       <motion.div style={{ y: sceneY }} className="absolute inset-0 -z-10">
-        <div className="absolute inset-x-0 bottom-0 top-[38%] md:inset-0">
+        <div className="absolute inset-x-0 bottom-0 top-[38%] md:top-[24%]">
           <GetLayersSlot name="heroBackground" />
         </div>
         {/* legibility scrims */}
@@ -46,14 +46,14 @@ export function Hero() {
         <div className="pointer-events-none absolute inset-x-0 bottom-0 h-[45%] bg-gradient-to-t from-ink via-ink/70 to-transparent" />
       </motion.div>
 
-      <motion.div style={{ opacity: fade }} className="container-x relative flex flex-1 flex-col pt-28 md:pt-32">
+      <motion.div style={{ opacity: fade }} className="container-x relative flex min-h-0 flex-1 flex-col pt-24 md:pt-28">
         {/* top band */}
         <div className="grid gap-10 md:grid-cols-12">
           <div className="md:col-span-7">
             <motion.p
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
-              transition={{ delay: 0.3, duration: 1 }}
+              transition={{ delay: 0.05, duration: 0.6 }}
               className="eyebrow mb-6 flex items-center gap-3"
             >
               <span className="inline-block h-1.5 w-1.5 rounded-full bg-accent" />
@@ -65,7 +65,7 @@ export function Hero() {
                   <motion.p
                     initial={reduce ? { opacity: 0 } : { y: "110%" }}
                     animate={reduce ? { opacity: 1 } : { y: "0%" }}
-                    transition={{ delay: 0.45 + i * 0.12, duration: 1.1, ease }}
+                    transition={{ delay: 0.1 + i * 0.08, duration: 0.8, ease }}
                     className={`text-[clamp(1.6rem,3.4vw,3rem)] font-medium leading-[1.08] tracking-[-0.035em] ${i === 2 ? "text-mute" : ""}`}
                   >
                     {t(l)}
@@ -78,7 +78,7 @@ export function Hero() {
           <motion.div
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.9, duration: 1, ease }}
+            transition={{ delay: 0.25, duration: 0.7, ease }}
             className="flex flex-col gap-8 md:col-span-5 md:items-end md:pt-10 md:text-right"
           >
             <p className="max-w-[26rem] text-[0.98rem] leading-relaxed text-mute">{t(ui.hero.body)}</p>
@@ -95,13 +95,13 @@ export function Hero() {
         </div>
 
         {/* middle band: portrait + location */}
-        <div className="mt-auto flex items-end justify-between gap-6 pb-3 pt-10">
+        <div className="mt-auto flex items-end justify-between gap-6 pb-3 pt-6">
           <motion.button
             type="button"
             onClick={() => scrollToId("about")}
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
-            transition={{ delay: 1.4, duration: 1 }}
+            transition={{ delay: 0.5, duration: 0.6 }}
             className="group flex items-center gap-3 text-mute"
             aria-label={t(ui.hero.scroll)}
           >
@@ -114,7 +114,7 @@ export function Hero() {
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 1.2, duration: 1, ease }}
+            transition={{ delay: 0.4, duration: 0.7, ease }}
             className="hidden items-end gap-4 sm:flex"
           >
             <div className="text-right">
@@ -132,13 +132,13 @@ export function Hero() {
       {/* colossal wordmark */}
       <motion.div style={{ y: wordY }} className="relative select-none overflow-hidden">
         <h1 className="sr-only">{site.name}</h1>
-        <div aria-hidden className="display -mb-[0.13em] px-[1.5vw] text-[clamp(3.6rem,min(12vw,19svh),14rem)] uppercase">
+        <div aria-hidden className="display px-[1.5vw] pb-[1.5svh] text-[clamp(3.2rem,min(12vw,15svh),13rem)] uppercase">
           {["MERT KUZEY", "ÇETİN"].map((w, i) => (
-            <div key={w} className="overflow-hidden">
+            <div key={w} className="overflow-hidden pt-[0.12em] -mt-[0.12em] pb-[0.14em] -mb-[0.14em]">
               <motion.div
                 initial={reduce ? { opacity: 0 } : { y: "100%" }}
                 animate={reduce ? { opacity: 1 } : { y: "0%" }}
-                transition={{ delay: 0.15 + i * 0.12, duration: 1.3, ease }}
+                transition={{ delay: 0.05 + i * 0.08, duration: 0.9, ease }}
                 className={`flex items-baseline justify-between whitespace-nowrap ${i === 1 ? "text-transparent [-webkit-text-stroke:1px_rgba(242,242,242,0.55)]" : ""}`}
               >
                 {w}

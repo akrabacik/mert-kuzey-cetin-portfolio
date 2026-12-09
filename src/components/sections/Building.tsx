@@ -17,7 +17,7 @@ export function Building() {
       <div className="container-x relative">
         <Reveal>
           <div className="flex items-center gap-3">
-            <span className="eyebrow text-accent">05</span>
+            <span className="eyebrow text-accent">06</span>
             <span className="eyebrow">{t(ui.building.label)}</span>
           </div>
         </Reveal>

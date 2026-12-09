@@ -64,6 +64,7 @@ export const ui = {
       tr: "Kurum içi araçlar ve ürün konseptlerinden bir seçki. Her biri gerçek durumuyla etiketlenmiştir.",
     },
     view: { en: "View Case Study", tr: "Vaka Çalışmasını Gör" },
+    live: { en: "Live demo", tr: "Canlı demo" },
     stackTbd: { en: "Stack to be defined", tr: "Teknoloji yığını belirlenecek" },
   },
   caseStudy: {

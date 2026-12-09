@@ -10,10 +10,9 @@ export const site = {
   linkedin: "https://www.linkedin.com/in/mertkuzeycetin/",
   // PLACEHOLDER — replace with your GitHub profile URL
   github: "https://github.com/your-github",
-  // PLACEHOLDER — replace with your public email address
-  email: "hello@example.com",
+  email: "kuzeymertcetin@hotmail.com",
   /** Put your CV at /public/cv/ and set the path, e.g. "/cv/Mert-Kuzey-Cetin-CV.pdf". Empty = button shows "soon". */
-  cvUrl: "",
+  cvUrl: "/cv/Mert-Kuzey-Cetin-CV.pdf",
   /** Put your photo at /public/images/ and set the path, e.g. "/images/portrait.jpg". Empty = placeholder. */
   portrait: "",
   contactFormEndpoint: process.env.NEXT_PUBLIC_CONTACT_FORM_ENDPOINT || "",

@@ -55,7 +55,7 @@ export function Contact() {
       <div className="container-x">
         <Reveal>
           <div className="flex items-center gap-3">
-            <span className="eyebrow text-accent">06</span>
+            <span className="eyebrow text-accent">07</span>
             <span className="eyebrow">{t(ui.contact.label)}</span>
           </div>
         </Reveal>
