@@ -45,7 +45,7 @@ export function Building() {
       <div className="relative mt-20 flex overflow-hidden border-y border-line py-6 [mask-image:linear-gradient(90deg,transparent,#000_10%,#000_90%,transparent)]" aria-hidden>
         <div className="flex shrink-0 animate-marquee gap-12 whitespace-nowrap pr-12">
           {loop.map((b, i) => (
-            <span key={i} className="flex items-center gap-12 text-3xl font-medium tracking-tight text-mute/60 md:text-5xl">
+            <span key={i} className="flex items-center gap-12 text-3xl font-medium tracking-tight text-mute md:text-5xl">
               {t(b)} <span className="text-accent">✦</span>
             </span>
           ))}

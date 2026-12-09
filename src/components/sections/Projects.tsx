@@ -41,7 +41,7 @@ export function Projects() {
 function ProjectCard({ project: p, ratio }: { project: Project; ratio: string }) {
   const { t } = useLang();
   return (
-    <Link href={`/projects/${p.slug}`} className="group block" aria-label={`${p.name} — ${t(ui.projects.view)}`}>
+    <Link href={`/projects/${p.slug}`} className="group block">
       <div className="relative">
         <ProjectCover project={p} className={cn(ratio, "rounded-[var(--radius-md)] border border-line transition-colors duration-500 group-hover:border-line-2")} />
         <div className="pointer-events-none absolute inset-x-0 top-0 flex items-center justify-between p-4">

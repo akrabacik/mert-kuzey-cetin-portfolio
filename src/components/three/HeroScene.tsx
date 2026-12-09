@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { isLowPowerDevice } from "@/lib/utils";
+import { hasHardwareWebGL, isLowPowerDevice, whenIdle } from "@/lib/utils";
 
 /**
  * Lazy-loaded GetLayers "Aether Flux" scene.
@@ -14,7 +14,7 @@ export function HeroScene({ className }: { className?: string }) {
   const [mode, setMode] = useState<"pending" | "webgl" | "static">("pending");
 
   useEffect(() => {
-    if (isLowPowerDevice()) {
+    if (isLowPowerDevice() || !hasHardwareWebGL()) {
       setMode("static");
       return;
     }
@@ -22,6 +22,8 @@ export function HeroScene({ className }: { className?: string }) {
     let cleanup = () => {};
     (async () => {
       try {
+        await whenIdle();
+        if (disposed) return;
         const { AetherFlux, AETHER_SITE_TINT } = await import("./aether-flux");
         if (disposed || !canvas.current || !wrap.current) return;
         const w = window.innerWidth;
