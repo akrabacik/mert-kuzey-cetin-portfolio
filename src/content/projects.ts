@@ -191,6 +191,7 @@ export const projects: Project[] = [
     tech: [],
     cover: "pharmacy",
     liveUrl: "https://pharma-ai-eight.vercel.app/dashboard",
+    image: "/images/projects/ai-pharmacy-assistant/dashboard.webp",
     caseStudy: {
       overview: {
         en: "A concept for an assistant that helps a pharmacy owner understand operations and finances in plain language.",
@@ -210,7 +211,12 @@ export const projects: Project[] = [
         { en: "Designed the data inputs and assistant interactions.", tr: "Veri girdilerini ve asistan etkileşimlerini tasarladım." },
         { en: "Built a working dashboard prototype, deployed on Vercel.", tr: "Vercel üzerinde yayında olan çalışan bir dashboard prototipi geliştirdim." },
       ],
-      screenshots: [],
+      screenshots: [
+        {
+          src: "/images/projects/ai-pharmacy-assistant/dashboard.webp",
+          alt: { en: "PharmaAI main dashboard with revenue cards and quick actions (synthetic demo data)", tr: "Ciro kartları ve hızlı işlemlerle PharmaAI ana paneli (sentetik demo verisi)" },
+        },
+      ],
       results: [],
       future: [
         { en: "Connect real pharmacy data sources.", tr: "Gerçek eczane veri kaynaklarının bağlanması." },

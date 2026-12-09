@@ -6,7 +6,6 @@ import { site, focusAreas } from "@/content/site";
 import { LangProvider } from "@/lib/i18n";
 import { Nav } from "@/components/layout/Nav";
 import { Footer } from "@/components/layout/Footer";
-import { SmoothScroll } from "@/components/layout/SmoothScroll";
 import { CursorGlow } from "@/components/layout/CursorGlow";
 
 const description =
@@ -58,7 +57,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="grain">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personLd) }} />
         <LangProvider>
-          <SmoothScroll />
           <CursorGlow />
           <Nav />
           <main id="main">{children}</main>
