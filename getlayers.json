@@ -1,0 +1,22 @@
+{
+  "project": "Mert Kuzey Çetin — Portfolio",
+  "stack": "next",
+  "style": {
+    "styleId": "obsidian-luxe",
+    "note": "Used as the tint source; brand palette (#08090B / #15171C / #F2F2F2 / #858A96 / #537AFF) applied over scene CONFIG."
+  },
+  "compositions": {
+    "hero": "marcus-vane-hero"
+  },
+  "assets": [
+    {
+      "id": "aether-flux",
+      "type": "scene",
+      "slot": "heroBackground",
+      "preview": "https://www.getlayers.ai/?layer=aether-flux",
+      "file": "src/components/three/aether-flux.ts",
+      "tint": "AETHER_SITE_TINT in the same file"
+    }
+  ],
+  "slots": "src/components/getlayers/registry.ts"
+}

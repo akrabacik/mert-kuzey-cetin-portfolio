@@ -155,3 +155,14 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Next.js portfolio
+node_modules
+.next
+out
+.vercel
+.env*.local
+.env
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
