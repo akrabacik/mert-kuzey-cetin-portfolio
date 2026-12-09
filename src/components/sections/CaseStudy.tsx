@@ -119,8 +119,8 @@ export function CaseStudy({ slug }: { slug: string }) {
           <div className="grid gap-4 sm:grid-cols-2">
             {cs.screenshots.length
               ? cs.screenshots.map((s) => (
-                  <div key={s.src} className="relative aspect-[16/10] overflow-hidden rounded-[var(--radius-md)] border border-line">
-                    <Image src={s.src} alt={t(s.alt)} fill sizes="(min-width: 768px) 33vw, 100vw" className="object-cover" />
+                  <div key={s.src} className={`relative overflow-hidden rounded-[var(--radius-md)] border border-line ${cs.screenshots.length === 1 ? "aspect-[1600/728] sm:col-span-2" : "aspect-[16/10]"}`}>
+                    <Image src={s.src} alt={t(s.alt)} fill sizes="(min-width: 768px) 60vw, 100vw" className="object-cover object-left-top" />
                   </div>
                 ))
               : [0, 1].map((i) => (

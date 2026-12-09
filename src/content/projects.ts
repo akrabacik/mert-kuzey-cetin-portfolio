@@ -227,9 +227,10 @@ export const projects: Project[] = [
       en: "A conversational AI assistant concept combining voice interaction, business intelligence and personal productivity.",
       tr: "Sesli etkileşim, iş zekâsı ve kişisel verimliliği bir araya getiren konuşmaya dayalı yapay zekâ asistanı konsepti.",
     },
-    status: "concept",
+    status: "prototype",
     tech: ["ElevenLabs", "AI APIs"],
     cover: "voice",
+    image: "/images/projects/aishuman/dashboard.webp",
     caseStudy: {
       overview: {
         en: "A voice-first assistant concept that you talk to about your work, your data and your day.",
@@ -248,7 +249,12 @@ export const projects: Project[] = [
         { en: "Explored voice interaction patterns.", tr: "Sesli etkileşim kalıplarını araştırdım." },
         { en: "Connected voice synthesis with AI APIs.", tr: "Ses sentezini yapay zekâ API'leriyle bağladım." },
       ],
-      screenshots: [],
+      screenshots: [
+        {
+          src: "/images/projects/aishuman/dashboard.webp",
+          alt: { en: "AIsHuman dashboard — standby state with live transcript, quick commands and connected services", tr: "AIsHuman paneli — bekleme durumu, canlı transkript, hızlı komutlar ve bağlı servisler" },
+        },
+      ],
       results: [],
       future: [
         { en: "Connectors to calendars and business data.", tr: "Takvim ve iş verilerine bağlantılar." },

@@ -14,7 +14,7 @@ export const site = {
   /** Put your CV at /public/cv/ and set the path, e.g. "/cv/Mert-Kuzey-Cetin-CV.pdf". Empty = button shows "soon". */
   cvUrl: "/cv/Mert-Kuzey-Cetin-CV.pdf",
   /** Put your photo at /public/images/ and set the path, e.g. "/images/portrait.jpg". Empty = placeholder. */
-  portrait: "",
+  portrait: "/images/portrait.jpg",
   contactFormEndpoint: process.env.NEXT_PUBLIC_CONTACT_FORM_ENDPOINT || "",
   year: 2026,
 };
